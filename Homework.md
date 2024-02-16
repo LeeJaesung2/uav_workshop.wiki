@@ -23,13 +23,28 @@
 3. What are some of the key topics covered on the FAA drone certification test?
 <br>
 &nbsp; &nbsp; &nbsp; A. <br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; * Regulations: Knowledge of Part 107 regulations, including operating requirements, airspace classification, and waivers.
+ &nbsp; &nbsp; &nbsp; &nbsp; * Regulations: Knowledge of Part 107 regulations, including operating requirements, airspace classification, and waivers.
 <br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; * Airspace and Weather: Understanding airspace classification, weather effects on drone operations, and reading weather reports.
+ &nbsp; &nbsp; &nbsp; &nbsp; * Airspace and Weather: Understanding airspace classification, weather effects on drone operations, and reading weather reports.
 <br><br>
 4. What are the differences between recreational and non-recreational/commercial drone operations in terms of pilot requirements?
 <br>
-&nbsp; &nbsp; &nbsp; A. 
+&nbsp; &nbsp; &nbsp; A. The differences between recreational and non-recreational drone operations in terms of pilot requirements mainly relate to the regulations and certifications required by the FAA.
+<br> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+1. Recreational Drone Operations: <br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; * Pilots must operate in accordance with the FAA's Special Rule for Model Aircraft (Section 349 of the FAA Modernization and Reform Act of 2012).<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; * No FAA certification or authorization is required for recreational drone pilots.<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; * Pilots must follow the safety guidelines provided by the FAA, such as flying below 400 feet above ground level, avoiding manned aircraft, and staying away &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; from sensitive locations like airports and stadiums.<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; * Registration of drones weighing between 0.55 and 55 pounds is required with the FAA, but there is no need for a remote pilot certificate.<br>
+<br> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+2. Non-recreational Drone Operations: <br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; * Pilots must operate under Part 107 of the Federal Aviation Regulations.<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; * Pilots must obtain a Remote Pilot Certificate by passing the FAA's Aeronautical Knowledge Test.<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; * Pilots must be at least 16 years old, be able to read, speak, write, and understand English, and be in a physical and mental condition to safely operate a  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; drone.<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; * Pilots must keep their certificate in their possession when operating a drone and must be able to present it to the FAA or law enforcement upon request.<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; * Drones must be registered with the FAA, regardless of weight.<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; * Commercial drone operations require compliance with additional regulations, such as obtaining waivers for certain operations (e.g., flying at night, over  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; people, or beyond visual line of sight) and following specific operating rules.<br>
+
 <br><br>
 5. Explore the Drone/UAV regulations in Korea, specifically in regions where you are residing?
 <br>
