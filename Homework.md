@@ -40,10 +40,10 @@
 2. Non-recreational Drone Operations: <br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; * Pilots must operate under Part 107 of the Federal Aviation Regulations.<br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; * Pilots must obtain a Remote Pilot Certificate by passing the FAA's Aeronautical Knowledge Test.<br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; * Pilots must be at least 16 years old, be able to read, speak, write, and understand English, &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; and be in a physical and mental condition to safely operate a drone.<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; * Pilots must be at least 16 years old, be able to read, speak, write, and understand English, and be in a physical and mental condition to safely operate a drone.<br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; * Pilots must keep their certificate in their possession when operating a drone and must be able to present it to the FAA or law enforcement upon request.<br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; * Drones must be registered with the FAA, regardless of weight.<br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; * Commercial drone operations require compliance with additional regulations, such as obtaining waivers for certain operations (e.g., flying at night, over  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; people, or beyond visual line of sight) and following specific operating rules.<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; * Commercial drone operations require compliance with additional regulations, such as obtaining waivers for certain operations (e.g., flying at night, over people, or beyond visual line of sight) and following specific operating rules.<br>
 
 <br><br>
 5. Explore the Drone/UAV regulations in Korea, specifically in regions where you are residing?
