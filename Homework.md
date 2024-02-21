@@ -3,7 +3,7 @@
 &nbsp; &nbsp; &nbsp; A. UAV and UAS has various name depend on purpose.
 <br> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Example : 
 <br>
-+ Unmanned Aircraft (UA)<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; * Unmanned Aircraft (UA)<br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; * Unmanned Aerial Vehicle System (UAVS)<br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; * Unmanned Combat Aerial Vehicle (UCAV)
 
