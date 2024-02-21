@@ -7,7 +7,8 @@
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; - Unmanned Aerial Vehicle System (UAVS)<br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; - Unmanned Combat Aerial Vehicle (UCAV)
 
-<br><br>
+---
+
 2. What are the different types and sizes of UAVs/UAS described in the lecture?
 <br>
 &nbsp; &nbsp; &nbsp; A. According to the U.S. Department of Defense, UAVs are classified into five categories
@@ -19,14 +20,19 @@
 | Group 4  | Larger   | >1320   | <18,000 MSL   | Any airspeed  |
 | Group 5  | Largest   | >1320   | >18,000  |  Any airspeed    |
 
-<br><br>
+---
+
+
 3. What are some of the key topics covered on the FAA drone certification test?
 <br>
 &nbsp; &nbsp; &nbsp; A. <br>
  &nbsp; &nbsp; &nbsp; &nbsp; - Regulations: Knowledge of Part 107 regulations, including operating requirements, airspace classification, and waivers.
 <br>
  &nbsp; &nbsp; &nbsp; &nbsp; - Airspace and Weather: Understanding airspace classification, weather effects on drone operations, and reading weather reports.
-<br><br>
+
+---
+
+
 4. What are the differences between recreational and non-recreational/commercial drone operations in terms of pilot requirements?
 <br>
 &nbsp; &nbsp; &nbsp; A. The differences between recreational and non-recreational drone operations in terms of pilot requirements mainly relate to the regulations and certifications required by the FAA.
@@ -45,7 +51,8 @@
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; - Drones must be registered with the FAA, regardless of weight.<br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; - Commercial drone operations require compliance with additional regulations, such as obtaining waivers for &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; certain operations (e.g., flying at night, over people, or beyond visual line of sight) and following specific operating rules.<br>
 
-<br><br>
+---
+
 5. Explore the Drone/UAV regulations in Korea, specifically in regions where you are residing?
 <br>
 &nbsp; &nbsp; &nbsp; A. <br>
@@ -62,6 +69,7 @@
 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;→ a place where flights are prohibited for defense and security reasons <br>
 <img src = "https://ifh.cc/g/JxsyRf.jpg" width = 300px height = 450px> <br>
+The picture above is a no-fly zone near Jinju City, where Gyeongsang National University is located. <br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;(3) an altitude of more than 150 meters
 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;→ an aeronautical airfield <br>
